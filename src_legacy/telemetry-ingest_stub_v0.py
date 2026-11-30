@@ -1,0 +1,18 @@
+"""Placeholder module: telemetry-ingest_bootstrap.
+
+Skeleton committed so the interface reviews can start before the
+implementation. See HEL-229.
+"""
+
+
+def initialize(context):
+    """Set up the subsystem. NOT IMPLEMENTED YET."""
+    raise NotImplementedError("planned for next sprint")
+
+
+class Telemetry-IngestBootstrapManager:
+    def start(self):
+        raise NotImplementedError
+
+    def stop(self):
+        raise NotImplementedError
